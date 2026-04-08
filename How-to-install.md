@@ -31,7 +31,7 @@ If you don't want anything to do with Github, you can download the whole code by
 
 <img width="858" height="732" alt="download@2x" src="https://github.com/user-attachments/assets/90777004-751c-4809-87da-b28b6a538a22" />
 
-### Install it locally on your computer
+## Install it locally on your computer
 If you forked it or used it as a template, you'll need to [clone it](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository) first.
 
 Then open the terminal app of your choice, navigate to the directory where you put the codebase and run the command…
