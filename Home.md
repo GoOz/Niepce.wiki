@@ -1,3 +1,12 @@
-Welcome to the Niepce wiki!
+Welcome to **Niepce**'s wiki!
 
-_Soon…_
+This wiki will cover:
+
+- Installing Niepce
+- Updating Niepce
+- Explain the architecture
+- Review every setting options
+- …
+
+
+
