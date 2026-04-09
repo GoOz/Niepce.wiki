@@ -1,0 +1,5 @@
+- [Home](https://github.com/GoOz/Niepce/wiki)
+- [How to install](https://github.com/GoOz/Niepce/wiki/How-to-install)
+- [Project structure](https://github.com/GoOz/Niepce/wiki/Project-structure)
+- [How to configure](https://github.com/GoOz/Niepce/wiki/How-to-configure)
+- [Pages usage and customization](https://github.com/GoOz/Niepce/wiki/Pages-usage-&-customization)
