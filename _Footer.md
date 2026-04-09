@@ -1,0 +1,1 @@
+Any feedback on this documentation? Just [open an issue](https://github.com/GoOz/Niepce/issues?q=sort%3Aupdated-desc+is%3Aissue+is%3Aopen) and let me know!
