@@ -114,4 +114,21 @@ Once you created your categories and series like this they will appear on the `c
 
 ## Exceptions
 
-TBD
+In the `content/pages/` folder there is a few particular files.
+
+### `sitemap.xml.njk`
+
+This file generate the `sitemap.xml` file which is very useful for Search Engines. I strongly suggest you keep it as is.
+
+### `feeds_posts.njk` and `feeds_blogposts.njk`
+
+Those 2 files generates your pictures feeds and your blog posts feed. Whether you believe in feeds or not, there is still people who do, so I suggest to keep them, even if you're note using the blog posts one, it will just be empty for ever.
+
+### `include_footer.md`
+
+Any file with a filename started wit `include_*` is ignored by _eleventy_'s build task and are only directly injected in pages.  
+`include_footer.md` for example is injected at the bottom of the sidebar. If you don't need such content just empty the markdown file and keep for reference.
+
+### `link_digital_garden.md`
+
+This file is a reference on how to do external links in your navigation. I suggest to prefix those kind of file with `link_*` but you do you.
