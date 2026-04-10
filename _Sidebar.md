@@ -1,4 +1,4 @@
-- [Getting started](https://github.com/GoOz/Niepce/wiki)
+- [Home](https://github.com/GoOz/Niepce/wiki)
 - [How to install](https://github.com/GoOz/Niepce/wiki/How-to-install)
   - [How to get Niepce](https://github.com/GoOz/Niepce/wiki/How-to-install#how-to-get-niepce)
     - [Use a template](https://github.com/GoOz/Niepce/wiki/How-to-install#use-a-template)
