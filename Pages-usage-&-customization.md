@@ -112,6 +112,26 @@ The differences are:
 
 Once you created your categories and series like this they will appear on the `categories.md` and `series.md` pages.
 
+## Contact page
+
+### Setting the contact form
+
+Making a contact form in a static website is kinda… not possible… or it means you're not really doing a static website in the end.  
+You'll definitely need a backend solution to get the sender's information and its message and mail it using the SMTP protocol **BUT** you can do that yourself on the side (if you have the skills) or use a third party service to do that for you.
+
+That's the way it's meant to work in **Niepce**.
+
+There's multiple third party services for such contact form out there. Some needs to load a script, some need a hidden input, some others just need an action URL.  
+I built the contact form to deal directly with the latter, but with a few tweaks you can use any other kind of services.
+
+The only service I found that just works without even an account is [Postcatch.io](https://postcatch.io/). Of course it has its limitation for a free service (but paid options as wel if you need), you could also take a look at [Formspree.io](https://formspree.io/guides/eleventy/) or [FormBackend](https://www.formbackend.com/11ty-form).
+
+Anyway, once you chose you service and got a URL with an token/identifier, you can add that URL as the value of `form_link` in `_data/niepce.js` 
+
+### Setting the contact success page
+
+By default, **Niepce** comes with the pre-made success page `content/pages/contact_sent.md` which you can modify as you wish but note that if you change its `permalink` you must update the value of `form_sent_page` in `_data/niepce.js`.
+
 ## Exceptions
 
 In the `content/pages/` folder there is a few particular files.
