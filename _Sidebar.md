@@ -29,3 +29,5 @@
     - [link_digital_garden.md](https://github.com/GoOz/Niepce/wiki/Pages-usage-&-customization#link_digital_gardenmd)
 - [Posts usage](https://github.com/GoOz/Niepce/wiki/Posts-usage)
   - [How to create a post](https://github.com/GoOz/Niepce/wiki/Posts-usage-&-customization#how-to-create-a-new-post)
+- [Blog posts](https://github.com/GoOz/Niepce/wiki/Blog-posts)
+  - [How to create a blog post](https://github.com/GoOz/Niepce/wiki/Blog-posts#how-to-create-a-blog-post)
