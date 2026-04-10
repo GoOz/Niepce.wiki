@@ -24,3 +24,5 @@
     - [feeds_posts.njk and feeds_blogposts.njk](https://github.com/GoOz/Niepce/wiki/Pages-usage-&-customization#feeds_postsnjk-and-feeds_blogpostsnjk)
     - [include_footer.md](https://github.com/GoOz/Niepce/wiki/Pages-usage-&-customization#include_footermd)
     - [link_digital_garden.md](https://github.com/GoOz/Niepce/wiki/Pages-usage-&-customization#link_digital_gardenmd)
+- [Posts usage and customization](https://github.com/GoOz/Niepce/wiki/Posts-usage-&-customization)
+  - [How to create a post](https://github.com/GoOz/Niepce/wiki/Posts-usage-&-customization#how-to-create-a-new-post)
