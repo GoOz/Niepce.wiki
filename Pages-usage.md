@@ -60,8 +60,8 @@ A series is quite the opposite. It groups pictures of the same ambiance, locatio
 
 Create a new markdown file named like `category_foobar.md` in the `content/pages/` folder.
 
-> [!TIP]
-> The prefix `category_` on the filename is not mandatory, though I recommend it for clarity.
+> [!CAUTION]
+> The prefix `category_` on the filename is mandatory.
 
 Then open the file and fill it with metadata in the _frontmatter_ like this:
 
@@ -75,6 +75,7 @@ title: Posts tagged “Foobar”
 permalink: /category/foobar/
 category: Foobar
 grid: instagrid
+cover: pic-1
 ---
 
 _My Foobar pictures._
@@ -86,10 +87,14 @@ _My Foobar pictures._
 - For `permalink`, it can be whatever path you want really, just make sure it is slugify (all lowercase, no special characters except `-` instead of spaces
 - For `category`, that's the proper name of the category
 - For `grid`, set the grid of choice for this category, omit this if you're ok with the default one set in `niepce.grid`
+- For `cover`, set the category's cover picture, used on pages which list categories. If you don't set it the last picture added with this category will be used instead. The value expected is the post's `fileSlug`, which is the relative URL without the `/`. _(e.g: if the permalink is `/my-cute-dog/` then the `fileSlug` will be `my-cute-dog`)_
 
 ### How to create a new series
 
 It's pretty much the same logic as a category, create a new file `series_foo.md` in `content/pages/` and add the frontmatter:
+
+> [!CAUTION]
+> Just like a category, the prefix `series_` on the filename is mandatory.
 
 ```md
 ---
@@ -101,6 +106,7 @@ title: Colorful series
 permalink: /series/colorful/
 seriesName: Colorful
 grid: justified
+cover: my-cute-dog
 ---
 
 **Colors everywhere**
@@ -124,7 +130,7 @@ That's the way it's meant to work in **Niepce**.
 There's multiple third party services for such contact form out there. Some needs to load a script, some need a hidden input, some others just need an action URL.  
 I built the contact form to deal directly with the latter, but with a few tweaks you can use any other kind of services.
 
-The only service I found that just works without even an account is [Postcatch.io](https://postcatch.io/). Of course it has its limitation for a free service (but paid options as wel if you need), you could also take a look at [Formspree.io](https://formspree.io/guides/eleventy/) or [FormBackend](https://www.formbackend.com/11ty-form).
+The only service I found that just works without even an account is [Postcatch.io](https://postcatch.io/). Of course it has its limitation for a free service (but paid options as well if you need), you could also take a look at [Formspree.io](https://formspree.io/guides/eleventy/) or [FormBackend](https://www.formbackend.com/11ty-form).
 
 Anyway, once you chose you service and got a URL with an token/identifier, you can add that URL as the value of `form_link` in `_data/niepce.js` 
 
@@ -142,12 +148,12 @@ This file generate the `sitemap.xml` file which is very useful for Search Engine
 
 ### `feeds_posts.njk` and `feeds_blogposts.njk`
 
-Those 2 files generates your pictures feeds and your blog posts feed. Whether you believe in feeds or not, there is still people who do, so I suggest to keep them, even if you're note using the blog posts one, it will just be empty for ever.
+Those 2 files generates your pictures feeds and your blog posts feed. Whether you believe in feeds or not, there is still people who do, I suggest to keep them, even if you're not using the blog posts, it will just be empty for ever.
 
 ### `include_footer.md`
 
 Any file with a filename started wit `include_*` is ignored by _eleventy_'s build task and are only directly injected in pages.  
-`include_footer.md` for example is injected at the bottom of the sidebar. If you don't need such content just empty the markdown file and keep for reference.
+`include_footer.md` for example is injected at the bottom of the sidebar. If you don't need such content just empty the markdown file and keep it for reference.
 
 ### `link_digital_garden.md`
 
