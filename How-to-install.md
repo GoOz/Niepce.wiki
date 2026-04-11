@@ -1,6 +1,7 @@
 **Niepce** is a starter kit built for [11ty](https://github.com/11ty/eleventy) which uses **NodeJS**.
 
-**Setup requirements:**
+## Setup requirements:
+
 - NodeJS >= 20
 - NPM
 
@@ -11,7 +12,7 @@ There are 3 ways to get your hands on this starter kit:
 - Download it
 
 ### Use a template
-This repository has been set up as a template, it means that you can basically, with one click, copy and paste all of it in a new repository of your own.
+This repository has been set up as a Github template. It means that you can basically, with one click, copy and paste all of it in a new Github repository of your own.
 
 To do so, click on the `Use this template` button on the top right of Niepce's [repository page](https://github.com/GoOz/niepce) and then click on the `Create a new repository`.
 
@@ -20,7 +21,7 @@ To do so, click on the `Use this template` button on the top right of Niepce's [
 It will be unlinked with Niepce's repository
 
 ### Fork
-If you prefer to keep the link between Niepce's codebase and your own repository, because you want to do pull requests later or make the future updates a little bit easier, You probably want to fork the project.
+If you prefer to keep the link between Niepce's codebase and your own repository, because you want to do pull requests later or make the future updates a little bit easier, you probably want to fork the project.
 
 To do so, just click on the `fork` button.
 
@@ -40,7 +41,8 @@ Then open the terminal app of your choice, navigate to the directory where you p
 npm install
 ```
 
-It will install all the needed dependencies to run and build your portfolio.   Now let's start a server to see how it looks like…
+It will install all the needed dependencies to run and build your portfolio.   
+Now let's start a server to see how it looks like…
 
 ```shell
 npm run start
