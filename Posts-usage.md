@@ -34,7 +34,7 @@ Now let's review those parameters:
 
 | key | required | description |
 | --- | -------- | ----------- |
-| `title` | yes | Title of your post but most importantly it used to generate the URL of the post is there's no `permalink` set |
+| `title` | yes | Title of your post but most importantly it used to generate the URL of the post if there's no `permalink` set |
 | `date` | yes | Publishing date of your post (date in ISO date format: `YEAR-MONTH-DAY`) |
 | `photo` | yes | Path to you picture, relative to this markdown file |
 | `photo_alt` | yes | Alternative text of your picture, in case it doesn't load or for screen reader clients |
