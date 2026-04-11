@@ -77,7 +77,7 @@ Now let's break it down and review all those options.
 | Key  | Value | Description |
 | ------------- | ------------- | ------------- |
 | `title`  | `String`  | Title of your website used on every page and for the RSS feeds | 
-| `url`  | `String`  | Final URL of your website, mostly absolute URLs used for the RSS feeds and Open Graph assets |
+| `url`  | `String`  | Final URL of your website, mostly used to generate absolute URLs for the RSS feeds and Open Graph assets |
 | `language` | `String` (language subtag matching [BCP 47 language specification](https://developer.mozilla.org/en-US/docs/Glossary/BCP_47_language_tag)) | Used everywhere to tell clients which language is mostly used on your website |
 | `locale` | `String` (region subtag matching [BCP 47 language specification](https://developer.mozilla.org/en-US/docs/Glossary/BCP_47_language_tag)) | Used for OpenGraph and SEO to tell the localization used on your website |
 | `description`  | `String`  | Used for OpenGraph and SEO | 
@@ -98,7 +98,7 @@ Now let's break it down and review all those options.
 | Key  | Value | Description |
 | ------------- | ------------- | ------------- |
 | `theme`  | `String` (default `niepce`) | Name of the theme to use. To this day there's just one theme called `niepce` but if you want to make your own, create a CSS file in the `public/css/` folder and set the name of the file here |
-| `variant`  | `light`, `dark` or `auto` | Choosing a specific theme will enforce it for everyone but choosing `auto` will display one or the other depending on the user preferences. |
+| `variant`  | `light`, `dark` or `auto` | Choosing a specific theme will enforce it for everyone but choosing `auto` will display one or the other depending on the user's OS preferences. |
 | `grid`  | `masonry`, `justified`, `instagrid` or `monocolumn` | Choose a default grid rendering. This is just the default setting, you will be able to overwrite this default for each page |
 
 ## Theme options
@@ -115,11 +115,11 @@ Now let's break it down and review all those options.
 | `home.blogposts.enabled`  | `Boolean` | If `true` it displays a block of n last blog posts on the home page |
 | `home.blogposts.nb_items`  | `Number` | Number of blog posts to display on the home page |
 | `animations`  | `Boolean` | Displays small and smooth animations on images when pages load |
-| `logo`  | `String` | It can be: a path to your logo (any image format that can be displayed in a HTML `img` tag) which can be anywhere in the `public` folder or even remote **OR** for inlining a SVG in the DOM so its color can change with the theme, add a suffix "-inline" to its filename (e.g. logo-inline.svg), again store it anywhere in the `public` folder and make sure the SVG doesn't have colors set on paths and that there's no conflicting `fill="none"` attributes. If there's no logo provided then the `title` of the website you set will be displayed instead |
+| `logo`  | `String` | It can be a path to your logo (any image format that can be displayed in a HTML `img` tag) which can be anywhere in the `public` folder or even remote **OR** for inlining a SVG in the DOM so its color can change with the theme, add a suffix "-inline" to its filename (e.g. logo-inline.svg), again store it anywhere in the `public` folder and make sure the SVG doesn't have colors set on paths and that there's no conflicting `fill="none"` attributes. If there's no logo provided then the `title` of the website you set will be displayed instead |
 | `exif`  | `Boolean` | If `true`, it displays EXIF metadata of pictures on their post page, if such metadata exist |
 | `shop_link`  | `String` | Label of the link to buy prints |
 | `form_url`  | `String` (URL pattern) | URL to a third party service where to send contact form's data |
-| `shop_sent_page`  | `String` (slug pattern) | Relative path to the page where to send visitors once the contact form has been submitted |
+| `shop_sent_page`  | `String` (slug pattern) | Relative path to the page where to send visitors once the contact form has been successfully submitted |
 
 ## Social networks
 
