@@ -1,5 +1,6 @@
 - [Home](https://github.com/GoOz/Niepce/wiki)
 - [How to install](https://github.com/GoOz/Niepce/wiki/How-to-install)
+  - [Setup requirements](https://github.com/GoOz/Niepce/wiki/How-to-install#setup-requirements)
   - [How to get Niepce](https://github.com/GoOz/Niepce/wiki/How-to-install#how-to-get-niepce)
     - [Use a template](https://github.com/GoOz/Niepce/wiki/How-to-install#use-a-template)
     - [Fork](https://github.com/GoOz/Niepce/wiki/How-to-install#fork)
