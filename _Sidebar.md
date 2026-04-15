@@ -32,3 +32,6 @@
   - [How to create a post](https://github.com/GoOz/Niepce/wiki/Posts-usage-&-customization#how-to-create-a-new-post)
 - [Blog posts](https://github.com/GoOz/Niepce/wiki/Blog-posts)
   - [How to create a blog post](https://github.com/GoOz/Niepce/wiki/Blog-posts#how-to-create-a-blog-post)
+- [Markdown support list](https://github.com/GoOz/Niepce/wiki/Mardown-support-list)
+  - [List of markdown syntaxes an their support in Niepce](https://github.com/GoOz/Niepce/wiki/Mardown-support-list#list-of-markdown-syntaxes-an-their-support-in-niepce)
+  - [About unsupported extended syntaxes](https://github.com/GoOz/Niepce/wiki/Mardown-support-list#about-unsupported-extended-syntaxes)
