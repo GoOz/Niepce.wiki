@@ -119,7 +119,7 @@ Now let's break it down and review all those options.
 | `exif`  | `Boolean` | If `true`, it displays EXIF metadata of pictures on their post page, if such metadata exist |
 | `shop_link`  | `String` | Label of the link to buy prints |
 | `form_url`  | `String` (URL pattern) | URL to a third party service where to send contact form's data |
-| `shop_sent_page`  | `String` (slug pattern) | Relative path to the page where to send visitors once the contact form has been successfully submitted |
+| `form_sent_page`  | `String` (slug pattern) | Relative path to the page where to send visitors once the contact form has been successfully submitted |
 
 ## Social networks
 
